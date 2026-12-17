@@ -22,7 +22,7 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `perplexity/guardian-1-decider` | `262,144 tokens` | - | `2026-12-16T19:07:10.434Z` | `text, vision` | [Open](https://openrouter.ai/models/perplexity/guardian-1-decider) |
 | `nace-ai/drex-max-v2` | `262,144 tokens` | - | `2026-12-16T02:51:16.310Z` | `text, vision` | [Open](https://openrouter.ai/models/nace-ai/drex-max-v2) |
 | `google/gemini-decision-2` | `262,144 tokens` | - | `2026-12-16T02:41:31.445Z` | `text, vision, audio, video` | [Open](https://openrouter.ai/models/google/gemini-decision-2) |
-| `reflection/beam-1.0-501b-a23b` | `1,048,576 tokens` | $0.2600/M in | `2026-12-16T02:31:21.062Z` | `text, reasoning` | [Open](https://openrouter.ai/models/reflection/beam-1.0-501b-a23b) |
+| `reflection/beam-1.0-501b-a23b` | `1,048,576 tokens` | $0.1250/M in | `2026-12-16T02:31:21.062Z` | `text, reasoning` | [Open](https://openrouter.ai/models/reflection/beam-1.0-501b-a23b) |
 | `nvidia/nemotron-3.5-decision-8b` | `131,072 tokens` | - | `2026-12-16T01:42:14.399Z` | `text` | [Open](https://openrouter.ai/models/nvidia/nemotron-3.5-decision-8b) |
 | `nvidia/nemotron-3.5-decision-8b` | `131,072 tokens` | - | `2026-12-16T01:42:14.399Z` | `text` | [Open](https://openrouter.ai/models/nvidia/nemotron-3.5-decision-8b) |
 | `google/lyria-4` | `1,048,576 tokens` | **FREE** | `2026-12-16T01:21:03.114Z` | `text, audio` | [Open](https://openrouter.ai/models/google/lyria-4) |
@@ -30,7 +30,7 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `juice/juice-1` | `32,000 tokens` | $3.2000/M in | `2026-12-15T21:17:18.160Z` | `text, vision` | [Open](https://openrouter.ai/models/juice/juice-1) |
 | `qwen/qwen3.8-flash` | `1,000,000 tokens` | $0.1500/M in | `2026-12-15T21:02:45.384Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.8-flash) |
 | `google/gemini-decision-1` | `262,144 tokens` | - | `2026-12-15T21:01:08.418Z` | `text, vision, audio, video` | [Open](https://openrouter.ai/models/google/gemini-decision-1) |
-| `qwen/qwen3.8-flash-next` | `262,144 tokens` | $0.1500/M in | `2026-12-15T20:40:32.176Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.8-flash-next) |
+| `qwen/qwen3.8-flash-next` | `262,144 tokens` | - | `2026-12-15T20:40:32.176Z` | `text, vision, video, reasoning` | [Open](https://openrouter.ai/models/qwen/qwen3.8-flash-next) |
 | `perplexity/pplx-embed-v1-0.6b` | `32,000 tokens` | - | `2026-12-15T20:33:42.101Z` | `text` | [Open](https://openrouter.ai/models/perplexity/pplx-embed-v1-0.6b) |
 | `perplexity/pplx-embed-v1-4b` | `32,000 tokens` | - | `2026-12-15T20:33:41.057Z` | `text` | [Open](https://openrouter.ai/models/perplexity/pplx-embed-v1-4b) |
 | `liquid/d1.3` | `65,536 tokens` | - | `2026-12-15T19:42:09.763Z` | `text, vision` | [Open](https://openrouter.ai/models/liquid/d1.3) |
@@ -95,8 +95,8 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `anthropic/claude-mythos-5.1` | `1,000,000 tokens` | $10.0000/M in | `2026-12-04T19:40:11.208Z` | `text, vision, reasoning, tools` | [Open](https://openrouter.ai/models/anthropic/claude-mythos-5.1) |
 | `anthropic/claude-mythos-5` | `1,000,000 tokens` | $10.0000/M in | `2026-12-04T19:40:07.574Z` | `text, vision, reasoning, tools` | [Open](https://openrouter.ai/models/anthropic/claude-mythos-5) |
 | `openai/gpt-5.6-cyber` | `400,000 tokens` | $12.5000/M in | `2026-12-04T19:25:49.793Z` | `text, vision, reasoning, tools` | [Open](https://openrouter.ai/models/openai/gpt-5.6-cyber) |
-| `qwen/qwen4-35b-a3b` | `1,048,576 tokens` | $0.0240/M in | `2026-12-04T14:03:00.221Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen4-35b-a3b) |
-| `qwen/qwen4-35b-a3b` | `1,048,576 tokens` | $0.0240/M in | `2026-12-04T14:03:00.221Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen4-35b-a3b) |
+| `qwen/qwen4-35b-a3b` | `1,048,576 tokens` | $0.0200/M in | `2026-12-04T14:03:00.221Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen4-35b-a3b) |
+| `qwen/qwen4-35b-a3b` | `1,048,576 tokens` | $0.0200/M in | `2026-12-04T14:03:00.221Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen4-35b-a3b) |
 | `bytedance-seed/seed-audio-1-5` | `-` | - | `2026-12-04T07:23:24.893Z` | `text, vision, audio, video` | [Open](https://openrouter.ai/models/bytedance-seed/seed-audio-1-5) |
 | `amazon/rerank-v1` | `512 tokens` | - | `2026-12-03T23:43:45.830Z` | `text` | [Open](https://openrouter.ai/models/amazon/rerank-v1) |
 | `cohere/embed-multilingual-v3.0` | `512 tokens` | - | `2026-12-03T23:43:43.141Z` | `text` | [Open](https://openrouter.ai/models/cohere/embed-multilingual-v3.0) |
@@ -269,8 +269,8 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `google/gemini-4-neon` | `1,048,576 tokens` | $3.0000/M in | `2026-11-30T21:52:59.431Z` | `text, vision, audio, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemini-4-neon) |
 | `google/gemini-4-neon` | `1,048,576 tokens` | $3.0000/M in | `2026-11-30T21:52:59.431Z` | `text, vision, audio, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemini-4-neon) |
 | `inclusionai/ling-3.2-air` | `262,144 tokens` | $0.5000/M in | `2026-11-30T17:57:31.910Z` | `text, vision, reasoning, tools` | [Open](https://openrouter.ai/models/inclusionai/ling-3.2-air) |
-| `moonshotai/kimi-k3.1-pro` | `1,048,576 tokens` | $0.2100/M in | `2026-11-30T14:10:02.744Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/moonshotai/kimi-k3.1-pro) |
-| `moonshotai/kimi-k3.1-pro` | `1,048,576 tokens` | $0.2100/M in | `2026-11-30T14:10:02.744Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/moonshotai/kimi-k3.1-pro) |
+| `moonshotai/kimi-k3.1-pro` | `1,048,576 tokens` | $0.2070/M in | `2026-11-30T14:10:02.744Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/moonshotai/kimi-k3.1-pro) |
+| `moonshotai/kimi-k3.1-pro` | `1,048,576 tokens` | $0.2070/M in | `2026-11-30T14:10:02.744Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/moonshotai/kimi-k3.1-pro) |
 | `deepseek/deepseek-r1-0528` | `163,840 tokens` | $0.5000/M in | `2026-11-28T15:06:14.137Z` | `text, reasoning` | [Open](https://openrouter.ai/models/deepseek/deepseek-r1-0528) |
 | `baidu/ernie-5.5-flash-preview` | `1,024,000 tokens` | $0.2800/M in | `2026-11-27T07:46:01.600Z` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/baidu/ernie-5.5-flash-preview) |
 | `inclusionai/lingsante-3.1-air-vl` | `131,072 tokens` | $0.1200/M in | `2026-11-26T15:24:47.864Z` | `text, vision, reasoning, tools` | [Open](https://openrouter.ai/models/inclusionai/lingsante-3.1-air-vl) |
@@ -364,7 +364,7 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `qwen/qwen3.5-27b` | `262,144 tokens` | $0.2600/M in | `2026-11-10T20:05:02.818Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.5-27b) |
 | `qwen/qwen3.5-27b` | `262,144 tokens` | $0.2600/M in | `2026-11-10T20:05:02.818Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.5-27b) |
 | `qwen/qwen3.5-35b-a3b` | `262,144 tokens` | $0.0650/M in | `2026-11-10T20:05:01.129Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.5-35b-a3b) |
-| `qwen/qwen3.5-9b` | `262,144 tokens` | $0.0850/M in | `2026-11-10T20:04:59.562Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.5-9b) |
+| `qwen/qwen3.5-9b` | `262,144 tokens` | $0.0740/M in | `2026-11-10T20:04:59.562Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.5-9b) |
 | `qwen/qwen3.6-27b` | `262,144 tokens` | $0.3200/M in | `2026-11-10T20:04:57.906Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.6-27b) |
 | `qwen/qwen3.6-27b` | `262,144 tokens` | $0.3200/M in | `2026-11-10T20:04:57.906Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.6-27b) |
 | `qwen/qwen3.6-35b-a3b` | `262,144 tokens` | $0.1200/M in | `2026-11-10T20:04:54.602Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/qwen/qwen3.6-35b-a3b) |
@@ -850,9 +850,9 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `cohere/rerank-4-fast` | `32,768 tokens` | - | `2026-04-06T04:09:28.163Z` | `text` | [Open](https://openrouter.ai/models/cohere/rerank-4-fast) |
 | `cohere/rerank-4-pro` | `32,768 tokens` | - | `2026-04-06T04:09:14.253Z` | `text` | [Open](https://openrouter.ai/models/cohere/rerank-4-pro) |
 | `cohere/rerank-v3.5` | `4,096 tokens` | - | `2026-04-06T02:21:20.188Z` | `text` | [Open](https://openrouter.ai/models/cohere/rerank-v3.5) |
-| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0765/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
-| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0765/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
-| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0765/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
+| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0900/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
+| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0900/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
+| `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0900/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
 | `google/gemma-4-31b-it` | `262,144 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
 | `google/gemma-4-31b-it` | `131,072 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
 | `google/gemma-4-31b-it` | `262,144 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
@@ -1236,7 +1236,7 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `bytedance-seed/seed-2.0-lite` | `262,144 tokens` | $0.2500/M in | `2026-03-12T16:39:47.420Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/bytedance-seed/seed-2.0-lite) |
 | `arcee-ai/trinity-large-preview` | `131,000 tokens` | - | `2026-03-09T19:16:59.301Z` | `text` | [Open](https://openrouter.ai/models/arcee-ai/trinity-large-preview) |
 | `google/gemini-3.1-flash-lite-preview` | `1,048,576 tokens` | $0.2500/M in | `2026-03-03T16:32:04.999Z` | `text, vision, audio, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemini-3.1-flash-lite-preview) |
-| `deepseek/deepseek-v3.2` | `163,840 tokens` | $0.2800/M in | `2026-03-03T14:24:05.821Z` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/deepseek/deepseek-v3.2) |
+| `deepseek/deepseek-v3.2` | `163,840 tokens` | $0.2600/M in | `2026-03-03T14:24:05.821Z` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/deepseek/deepseek-v3.2) |
 | `liquid/lfm-2-24b-a2b` | `128,000 tokens` | - | `2026-02-27T20:41:09.601Z` | `text` | [Open](https://openrouter.ai/models/liquid/lfm-2-24b-a2b) |
 | `nvidia/nemotron-nano-12b-v2-vl` | `128,000 tokens` | - | `2026-02-27T19:15:13.186Z` | `text, vision, video, reasoning` | [Open](https://openrouter.ai/models/nvidia/nemotron-nano-12b-v2-vl) |
 | `nvidia/llama-nemotron-embed-vl-1b-v2` | `131,072 tokens` | - | `2026-02-27T19:14:47.568Z` | `text, vision` | [Open](https://openrouter.ai/models/nvidia/llama-nemotron-embed-vl-1b-v2) |
@@ -1346,7 +1346,7 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `~z-ai/glm-latest` | `1,048,576 tokens` | $1.4000/M in | `None` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/~z-ai/glm-latest) |
 | `~z-ai/glm-latest` | `1,048,576 tokens` | $1.4000/M in | `None` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/~z-ai/glm-latest) |
 | `~recursive/flint-latest` | `262,144 tokens` | **FREE** | `None` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/~recursive/flint-latest) |
-| `~moonshotai/kimi-pro-latest` | `1,048,576 tokens` | $0.2100/M in | `None` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/~moonshotai/kimi-pro-latest) |
+| `~moonshotai/kimi-pro-latest` | `1,048,576 tokens` | $0.2070/M in | `None` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/~moonshotai/kimi-pro-latest) |
 | `~google/gemini-neon-latest` | `1,048,576 tokens` | $3.0000/M in | `None` | `text, vision, audio, video, reasoning, tools` | [Open](https://openrouter.ai/models/~google/gemini-neon-latest) |
 
 ## License
