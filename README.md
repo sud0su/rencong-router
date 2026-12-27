@@ -2,7 +2,7 @@
 
 Fetch cloud models, inspect capabilities, publish clickable table automatically.
 
-## Available Cloud Models (1402)
+## Available Cloud Models (1403)
 
 | model name | context | pricing | modified at | capability tags | official link |
 | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,8 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `prime-intellect/intellect-4` | `1,048,576 tokens` | $0.1000/M in | `2026-12-19T04:03:24.176Z` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/prime-intellect/intellect-4) |
 | `prime-intellect/intellect-4` | `1,048,576 tokens` | $0.1000/M in | `2026-12-19T04:03:24.176Z` | `text, reasoning, tools` | [Open](https://openrouter.ai/models/prime-intellect/intellect-4) |
 | `black-forest-labs/flux-3-1-image` | `46,864 tokens` | - | `2026-12-18T22:51:04.623Z` | `text, vision, image-gen` | [Open](https://openrouter.ai/models/black-forest-labs/flux-3-1-image) |
-| `meta/muse-glimmer-1.5` | `1,048,576 tokens` | $0.3000/M in | `2026-12-18T21:52:43.641Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/meta/muse-glimmer-1.5) |
+| `meta/muse-glimmer-1.5` | `1,048,576 tokens` | $0.2900/M in | `2026-12-18T21:52:43.641Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/meta/muse-glimmer-1.5) |
+| `meta/muse-glimmer-1.5` | `1,048,576 tokens` | $0.2900/M in | `2026-12-18T21:52:43.641Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/meta/muse-glimmer-1.5) |
 | `celeris/celeris-1.1-decision` | `131,072 tokens` | - | `2026-12-18T20:44:50.572Z` | `text` | [Open](https://openrouter.ai/models/celeris/celeris-1.1-decision) |
 | `levanto/sage2` | `32,768 tokens` | - | `2026-12-18T19:22:21.818Z` | `text` | [Open](https://openrouter.ai/models/levanto/sage2) |
 | `openai/gpt-live-1.2` | `128,000 tokens` | - | `2026-12-18T18:53:57.305Z` | `text, audio` | [Open](https://openrouter.ai/models/openai/gpt-live-1.2) |
@@ -907,9 +908,9 @@ Fetch cloud models, inspect capabilities, publish clickable table automatically.
 | `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0562/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
 | `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0562/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
 | `google/gemma-4-26b-a4b-it` | `262,144 tokens` | $0.0562/M in | `2026-04-03T17:24:33.755Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-26b-a4b-it) |
-| `google/gemma-4-31b-it` | `262,144 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
-| `google/gemma-4-31b-it` | `262,144 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
-| `google/gemma-4-31b-it` | `262,144 tokens` | $0.2000/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
+| `google/gemma-4-31b-it` | `262,144 tokens` | $0.0690/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
+| `google/gemma-4-31b-it` | `262,144 tokens` | $0.0690/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
+| `google/gemma-4-31b-it` | `262,144 tokens` | $0.0690/M in | `2026-04-03T11:33:51.350Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/google/gemma-4-31b-it) |
 | `z-ai/glm-5v-turbo` | `202,752 tokens` | $1.2000/M in | `2026-04-01T17:00:01.920Z` | `text, vision, video, reasoning, tools` | [Open](https://openrouter.ai/models/z-ai/glm-5v-turbo) |
 | `rekaai/reka-flash-3` | `65,536 tokens` | $0.1000/M in | `2026-04-01T13:25:49.414Z` | `text, reasoning` | [Open](https://openrouter.ai/models/rekaai/reka-flash-3) |
 | `x-ai/grok-4.20-multi-agent-beta` | `2,000,000 tokens` | - | `2026-03-31T20:14:44.533Z` | `text, vision, reasoning` | [Open](https://openrouter.ai/models/x-ai/grok-4.20-multi-agent-beta) |
